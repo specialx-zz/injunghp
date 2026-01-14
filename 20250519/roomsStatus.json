@@ -1,0 +1,17 @@
+{
+    "01": {
+        "status": "진료중",
+        "start_time": "17:35",
+        "end_time": "19:36"
+    },
+    "05": {
+        "status": "진료중",
+        "start_time": "04:59",
+        "end_time": "12:00"
+    },
+    "02": {
+        "status": "진료중",
+        "start_time": "01:23",
+        "end_time": "03:25"
+    }
+}
